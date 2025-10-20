@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+    <style>
+      body{
+  padding: 25px;
+}
+.title {
+	color: #5C6AC4;
+}
+.sample{
+  background-position: centre centre;
+  width: 500px;
+  border: 2px solid green;
+  
+}
+.example1{
+  background-color: yellow;
+  border: 10px solid pink;
+  padding: 10px;
+  margin:14px;
+}
+.example2{
+  background-color: #DA1884;
+  border: 10px solid black;
+  padding:10px;
+  background position: centre centre;
+  margin: 14px;
+}
+    </style>
+  </head>
+  <body style="background-color: cyan;">
+      <h1 class="title">Hello World! </h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+      
+      
+      <img class="sample" src="https://4.img-dpreview.com/files/p/E~C667x0S5333x4000T1200x900~articles/3925134721/0266554465.jpeg">
+      
+      <!--Box model in CSS -->
+      <p class="example1">
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla 
+        pariatur. Excepteur sint occaecat cupidat
+        at non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        
+      </p>
+      
+        <p class="example2">
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla 
+        pariatur. Excepteur sint occaecat cupidat
+        at non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        
+      </p>
+      
+      
+  </body>
+</html>
